@@ -1,2 +1,2 @@
 The team 13 will develop a weather-viewing program that allows a user to view the current weather in their current location.
-The project is going to be developed to the course CS2212, at Western University. The main purpose of the project is to teach the fundaments of Software Engineering and collaborative work. Edited
+The project is going to be developed to the course CS2212, at Western University. The main purpose of the project is to teach the fundaments of Software Engineering and collaborative work.
