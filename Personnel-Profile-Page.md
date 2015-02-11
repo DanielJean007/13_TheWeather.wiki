@@ -17,7 +17,7 @@ Second year Computer Science major. Experience in various languages such as Java
 
 ## ~Yousif Al-Bayaty
 
-Second year Computer Science major. Experience in various languages such as Java, C, C++, etc. Responsible for application tasks including:GUI
+Second year Computer Science major. Experience in various languages such as Java, C, C++, etc. Responsible for application tasks including:GUI.  I enjoy video games such as hearthstone and league of legends, and sports such as swimming, volleyball, and ping pong
 
 ## Lewis Rafe Liam Beatty
 
