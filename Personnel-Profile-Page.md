@@ -15,6 +15,6 @@ Informations:
 ## Jonathan Lam
 Second year Computer Science major. Experience in various languages such as Java, C, C++, etc. Responsible for application tasks including: refreshing, quitting, and showing weather according to location.
 
-## Yousif Al-Bayaty
+## ~Yousif Al-Bayaty
 
 Second year Computer Science major. Experience in various languages such as Java, C, C++, etc. Responsible for application tasks including:GUI
