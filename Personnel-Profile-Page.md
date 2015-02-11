@@ -1,4 +1,4 @@
-Emails:
+## Emails:
 Yousif Al-Bayaty, yalbayat@uwo.ca
 Emily Yip, eyip4@uwo.ca
 Lewis Rafe Liam Beatty, lbeatty7@uwo.ca
@@ -14,3 +14,7 @@ Informations:
 
 ## Jonathan Lam
 Second year Computer Science major. Experience in various languages such as Java, C, C++, etc. Responsible for application tasks including: refreshing, quitting, and showing weather according to location.
+
+## Yousif Al-Bayaty
+
+Second year Computer Science major. Experience in various languages such as Java, C, C++, etc. Responsible for application tasks including:GUI
